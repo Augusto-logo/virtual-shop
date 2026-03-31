@@ -96,8 +96,6 @@ Endpoints de documentação:
 
 ## Migrations com Django
 
-Por enquanto você pediu para ignorar detalhes da infraestrutura do banco. Assim que o Postgres no Docker estiver pronto:
-
 ```powershell
 uv run python manage.py makemigrations
 uv run python manage.py migrate
@@ -137,10 +135,3 @@ Os documentos de produto e arquitetura estão em `docs/`:
 - `docs/regras-de-negocio.md`
 - `docs/features-roadmap.md`
 - `docs/arquitetura-api.md`
-
-## Próximos Passos Recomendados
-
-1. Implementar schemas Pydantic para requests/responses.
-2. Implementar camada de serviços para regras de negócio.
-3. Ligar endpoints ao Django ORM.
-4. Escrever testes de integração para o fluxo de carrinho e checkout.
